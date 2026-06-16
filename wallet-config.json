@@ -1,12 +1,12 @@
 {
   "player": {
-    "name": "usernamemu",
+    "name": "dudung212",
     "color": "Red",
     "t": "hello"
   },
   "auth": {
-    "walletAddress": "walletsolyangdipakek",
-    "sessionToken": "tokensession"
+    "walletAddress": "Ande7npNBtK5fvdcqefSsMWginAphYpL55XMbbkBKHKj",
+    "sessionToken": "eyJ3YWxsZXQiOiJBbmRlN25wTkJ0SzVmdmRjcWVmU3NNV2dpbkFwaFlwTDU1WE1iYmtCS0hLaiIsInR5cGUiOiJzZXNzaW9uIiwidGltZXN0YW1wIjoxNzgxNjM0MzkzODM2LCJub25jZSI6IjFmNzNlZDgzZTdlN2M0MTViZjAxZjM0NmVjZWM4NWI4In0=.e26c2d0723a35fd50e6f36b2b552ec3e8cfe92333c419bcf42219fc12c7d3cb4"
   },
   "gameServer": {
     "url": "wss://game-production-87db.up.railway.app/"
