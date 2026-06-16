@@ -1,0 +1,14 @@
+{
+  "player": {
+    "name": "usernamemu",
+    "color": "Red",
+    "t": "hello"
+  },
+  "auth": {
+    "walletAddress": "walletsolyangdipakek",
+    "sessionToken": "tokensession"
+  },
+  "gameServer": {
+    "url": "wss://game-production-87db.up.railway.app/"
+  }
+}
